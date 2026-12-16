@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "radar-normativo",
+    "name": "Radar Normativo",
+    "kind": "Regulatory intelligence",
+    "status": "Prototype + data collector",
+    "role": "Product prototype and data pipeline",
+    "stack": [
+      "Node.js",
+      "Apify",
+      "HTML parsing"
+    ],
+    "intro": "A monitoring prototype for Argentina’s Official Gazette, alongside an Apify actor that extracts First Section notices.",
+    "problem": "Legal and compliance teams need a faster way to find relevant notices in a daily edition of the Official Gazette.",
+    "work": "Built a separate monitoring interface prototype and a collector that saves one dataset record per notice, including identifiers, text and annex metadata.",
+    "decision": "The actor checkpoints notices by ID so an interrupted run can resume without collecting records it already stored.",
+    "scope": "The prototype and actor are separate components. A live integration between the prototype and the actor has not been verified.",
+    "caption": "Screenshot of the local product prototype.",
+    "image": "radar.png",
+    "alt": "Radar Normativo’s keyword filter showing matching notices from the Official Gazette."
+  },
+  {
+    "slug": "ironbot",
+    "name": "IronBot / Radar Laboral",
+    "kind": "Job discovery",
+    "status": "Local MVP",
+    "role": "Product and full-stack development",
+    "stack": [
+      "Python",
+      "JavaScript",
+      "Chrome extension"
+    ],
+    "intro": "A local job-search tool that matches listings against skills, work mode and salary preferences.",
+    "problem": "Comparing listings across sources means repeating the same search and manually checking fit.",
+    "work": "Built a local workflow for importing a CV or entering a profile, ranking matches and browsing paginated results. A companion browser extension assists with application forms.",
+    "decision": "The interface separates retrieved listings from ranked matches and surfaces incomplete source coverage. Missing salary is treated as unknown.",
+    "scope": "Local MVP. The extension aids form completion and users review their applications.",
+    "caption": "Screenshot of the local MVP with a sample profile.",
+    "image": "ironbot.png",
+    "alt": "Radar Laboral interface with the sample IT profile and its extracted test skills."
+  },
+  {
+    "slug": "reboti",
+    "name": "Reboti",
+    "kind": "Browser game",
+    "status": "Playable prototype",
+    "role": "Game design and development",
+    "stack": [
+      "JavaScript",
+      "Canvas",
+      "Web Audio"
+    ],
+    "intro": "A cooking puzzle game where you aim, bounce and hit recipe stations in order before serving.",
+    "problem": "Make a cooking game that is easy to pick up on a touchscreen and rewards precise aiming.",
+    "work": "Built the browser prototype with pizza and doughnut recipes, twenty levels, hints and locally saved progression.",
+    "decision": "A fixed-step physics loop keeps trajectories deterministic. Players can aim by dragging or use an angle control.",
+    "scope": "Playable web prototype with local progress. The engine’s ten checks passed, including a playable solution for each level.",
+    "caption": "Gameplay screenshot from the local web prototype.",
+    "image": "reboti.png",
+    "alt": "Reboti’s first pizza level showing the aiming guide, ingredient stations and recipe ticket."
+  },
+  {
+    "slug": "interbanking",
+    "name": "Investment workflows",
+    "kind": "Enterprise fintech",
+    "status": "Visual recreation",
+    "role": "Frontend developer on the Stefanini team",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Chakra UI"
+    ],
+    "intro": "Portfolio holdings and transaction review workflows for an enterprise investment product.",
+    "problem": "Investment teams need to find holdings and check transaction details across banks and currencies.",
+    "work": "Contributed to the holdings and authorization screens, including filters, selectable tables and pagination.",
+    "decision": "A transaction’s stable order ID preserves selection identity across table updates.",
+    "scope": "An independently designed recreation uses entirely fictional data. It illustrates the interaction patterns I worked on.",
+    "caption": "Visual recreation · fictional data.",
+    "image": "investments.png",
+    "alt": "Fictional portfolio holdings dashboard with summary balances and a table of three sample funds."
+  },
+  {
+    "slug": "trama",
+    "name": "Trama",
+    "kind": "Education research",
+    "status": "Research prototype",
+    "role": "Product concept and research prototype",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "intro": "A research prototype that organizes Argentine higher education institutions by the financial support they document.",
+    "problem": "Students face different costs across public and private institutions, and relevant scholarships are documented across many websites.",
+    "work": "Structured the research as a browsable inventory, with filters for institution type and the available evidence of financial support.",
+    "decision": "The inventory distinguishes documented programs from older evidence, external support and entries that still need verification.",
+    "scope": "Static research prototype. The inventory reflects the date of the research and does not accept scholarship applications.",
+    "caption": "Screenshot of the prototype’s research coverage and evidence categories.",
+    "image": "trama.png",
+    "alt": "Trama research prototype showing scholarship categories and a breakdown by institution type."
+  }
+]
