@@ -60,7 +60,7 @@ export function publishLanguages(projects: Project[], site?: string) {
       html = html.replace('<html lang="en">', '<html lang="' + tags[locale] + '">')
         .replace('</nav></header>', '</nav><nav class="language-menu" aria-label="' + group[locale] + '">' + languageLinks + '</nav></header>')
         .replace('href="https://github.com/lucho9595">GitHub ↗</a></div></section>',
-          'href="https://github.com/lucho9595">GitHub ↗</a><a class="button" href="https://wa.me/5491137601819">Phone</a></div></section>');
+          'href="https://github.com/lucho9595">GitHub ↗</a><a class="button" href="https://wa.me/5491137601819">Phone <span aria-hidden="true">↗</span></a></div></section>');
       if (locale !== 'en') {
         html = html.replace(/(href|src)="(?:\.\/|\.\.\/\.\.\/)assets\//g, '$1="' + base + 'assets/');
         if (site) html = html.replaceAll('="' + site + '/' + route + '"', '="' + site + '/' + prefix(locale) + route + '"');
