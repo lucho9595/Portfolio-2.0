@@ -8,7 +8,6 @@ const locales = ['es', 'en', 'pt'] as const;
 const names = { es: 'Español', en: 'English', pt: 'Português (Brasil)' };
 const tags = { es: 'es', en: 'en', pt: 'pt-BR' };
 const group = { es: 'Idioma del sitio', en: 'Site language', pt: 'Idioma do site' };
-const phoneLabel = { es: 'Teléfono', en: 'Phone', pt: 'Telefone' };
 const fields = ['name', 'kind', 'status', 'role', 'intro', 'problem', 'work', 'decision', 'scope', 'caption', 'alt'] as const;
 const escapeHtml = (value: string) => value.replace(/[&<>"']/g, character =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]!);
@@ -61,7 +60,7 @@ export function publishLanguages(projects: Project[], site?: string) {
       html = html.replace('<html lang="en">', '<html lang="' + tags[locale] + '">')
         .replace('</nav></header>', '</nav><nav class="language-menu" aria-label="' + group[locale] + '">' + languageLinks + '</nav></header>')
         .replace('href="https://github.com/lucho9595">GitHub ↗</a></div></section>',
-          'href="https://github.com/lucho9595">GitHub ↗</a><a class="button" href="https://wa.me/5491137601819">' + phoneLabel[locale] + ' · +54 9 1137601819 ↗</a></div></section>');
+          'href="https://github.com/lucho9595">GitHub ↗</a><a class="button" href="https://wa.me/5491137601819">Phone</a></div></section>');
       if (locale !== 'en') {
         html = html.replace(/(href|src)="(?:\.\/|\.\.\/\.\.\/)assets\//g, '$1="' + base + 'assets/');
         if (site) html = html.replaceAll('="' + site + '/' + route + '"', '="' + site + '/' + prefix(locale) + route + '"');
