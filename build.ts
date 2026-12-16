@@ -1,5 +1,6 @@
 import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { publishLanguages } from './locale.ts';
 
 process.chdir(fileURLToPath(new URL('.', import.meta.url)));
 
@@ -83,5 +84,6 @@ for (const project of published) {
   mkdirSync(`dist/${route}`, { recursive: true });
   writeFileSync(`dist/${route}index.html`, layout(`${project.name} | Luciano Coronel`, project.intro, content, route, '../../'));
 }
-console.log(`Built homepage and ${published.length} case studies.`);
+publishLanguages(published, site);
+console.log(`Built homepage and ${published.length} case studies in EN, ES and PT.`);
 

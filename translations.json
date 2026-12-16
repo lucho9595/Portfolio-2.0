@@ -1,0 +1,306 @@
+{
+  "ui": [
+    [
+      "Skip to content",
+      "Saltar al contenido",
+      "Pular para o conteúdo"
+    ],
+    [
+      "Luciano Coronel home",
+      "Inicio de Luciano Coronel",
+      "Página inicial de Luciano Coronel"
+    ],
+    [
+      "Main navigation",
+      "Navegación principal",
+      "Navegação principal"
+    ],
+    [
+      "Work",
+      "Proyectos",
+      "Projetos"
+    ],
+    [
+      "Experience",
+      "Experiencia",
+      "Experiência"
+    ],
+    [
+      "Contact",
+      "Contacto",
+      "Contato"
+    ],
+    [
+      "Full-Stack Developer",
+      "Desarrollador Full Stack",
+      "Desenvolvedor Full Stack"
+    ],
+    [
+      "Luciano Coronel builds web products, data pipelines and automation from Argentina.",
+      "Luciano Coronel desarrolla productos web, flujos de datos y automatizaciones desde Argentina.",
+      "Luciano Coronel desenvolve produtos web, pipelines de dados e automações na Argentina."
+    ],
+    [
+      "I build web products and turn messy public data into systems people can use.",
+      "Desarrollo productos web y convierto datos públicos dispersos en sistemas que la gente puede usar.",
+      "Desenvolvo produtos web e transformo dados públicos dispersos em sistemas que as pessoas podem usar."
+    ],
+    [
+      "Explore my work",
+      "Ver mis proyectos",
+      "Ver meus projetos"
+    ],
+    [
+      "Get in touch",
+      "Contactame",
+      "Entre em contato"
+    ],
+    [
+      "Areas of work",
+      "Áreas de trabajo",
+      "Áreas de atuação"
+    ],
+    [
+      "Web scraping &amp; data pipelines",
+      "Extracción web y flujos de datos",
+      "Web scraping e pipelines de dados"
+    ],
+    [
+      "AI-assisted development",
+      "Desarrollo asistido por IA",
+      "Desenvolvimento assistido por IA"
+    ],
+    [
+      "Selected work",
+      "Proyectos seleccionados",
+      "Projetos selecionados"
+    ],
+    [
+      "Since 2018",
+      "Desde 2018",
+      "Desde 2018"
+    ],
+    [
+      "2024–present",
+      "2024–actualidad",
+      "2024–atual"
+    ],
+    [
+      "Full-stack development for Interbanking, Toyota and Ford. Built investment workflows and worked on SQL business rules for a billing engine.",
+      "Desarrollo full stack para Interbanking, Toyota y Ford. Construí flujos de inversión y trabajé en reglas de negocio en SQL para un motor de facturación.",
+      "Desenvolvimento full stack para Interbanking, Toyota e Ford. Implementei fluxos de investimento e trabalhei em regras de negócio em SQL para um motor de faturamento."
+    ],
+    [
+      "Built and maintained production scrapers for public legal documents across five Latin American countries. Used Claude Code to support data quality reviews alongside automated checks and code review.",
+      "Desarrollé y mantuve scrapers en producción para documentos legales públicos de cinco países de Latinoamérica. Usé Claude Code como apoyo para revisar la calidad de los datos, junto con controles automatizados y revisión de código.",
+      "Desenvolvi e mantive scrapers em produção para documentos jurídicos públicos de cinco países da América Latina. Usei Claude Code para apoiar revisões da qualidade dos dados, junto com verificações automatizadas e revisão de código."
+    ],
+    [
+      "Developed web applications and maintained MySQL databases.",
+      "Desarrollé aplicaciones web y mantuve bases de datos MySQL.",
+      "Desenvolvi aplicações web e mantive bancos de dados MySQL."
+    ],
+    [
+      "Remote · LATAM",
+      "Remoto · LATAM",
+      "Remoto · LATAM"
+    ],
+    [
+      "Let's work together.",
+      "Trabajemos juntos.",
+      "Vamos trabalhar juntos."
+    ],
+    [
+      "Open to remote roles in full-stack development and data automation.",
+      "Estoy abierto a oportunidades remotas en desarrollo full stack y automatización de datos.",
+      "Estou aberto a oportunidades remotas em desenvolvimento full stack e automação de dados."
+    ],
+    [
+      "Email me",
+      "Escribime",
+      "Envie um e-mail"
+    ],
+    [
+      "All projects",
+      "Todos los proyectos",
+      "Todos os projetos"
+    ],
+    [
+      "Technologies",
+      "Tecnologías",
+      "Tecnologias"
+    ],
+    [
+      "The problem",
+      "El problema",
+      "O problema"
+    ],
+    [
+      "My contribution",
+      "Mi aporte",
+      "Minha contribuição"
+    ],
+    [
+      "Technical decision",
+      "Decisión técnica",
+      "Decisão técnica"
+    ],
+    [
+      "Current state",
+      "Estado actual",
+      "Estado atual"
+    ],
+    [
+      "HTML parsing",
+      "Análisis de HTML",
+      "Análise de HTML"
+    ],
+    [
+      "Chrome extension",
+      "Extensión de Chrome",
+      "Extensão para Chrome"
+    ]
+  ],
+  "projects": {
+    "radar-normativo": [
+      [
+        "Radar Normativo",
+        "Inteligencia normativa",
+        "Prototipo y recolector de datos",
+        "Prototipo de producto y flujo de datos",
+        "Un prototipo para monitorear el Boletín Oficial argentino, junto con un actor de Apify que extrae avisos de la Primera Sección.",
+        "Los equipos legales y de cumplimiento necesitan encontrar rápido los avisos relevantes de cada edición.",
+        "Construí un prototipo de interfaz y un recolector independiente que guarda un registro por aviso, con identificadores, texto y metadatos de anexos.",
+        "El actor guarda el progreso por ID de aviso para retomar una corrida interrumpida sin duplicar los registros.",
+        "El prototipo y el actor funcionan por separado. La integración en vivo está pendiente de verificación.",
+        "Captura del prototipo local.",
+        "Filtro por palabras clave con avisos coincidentes del Boletín Oficial."
+      ],
+      [
+        "Radar Normativo",
+        "Inteligência regulatória",
+        "Protótipo e coletor de dados",
+        "Protótipo de produto e pipeline de dados",
+        "Um protótipo para monitorar o Diário Oficial argentino, acompanhado de um ator da Apify que extrai publicações da Primeira Seção.",
+        "Equipes jurídicas e de compliance precisam encontrar rapidamente as publicações relevantes de cada edição.",
+        "Criei um protótipo de interface e um coletor independente que salva um registro por publicação, com identificadores, texto e metadados dos anexos.",
+        "O ator registra o progresso por ID para retomar uma execução interrompida sem duplicar os registros.",
+        "O protótipo e o ator funcionam separadamente. A integração ao vivo ainda precisa ser verificada.",
+        "Captura do protótipo local.",
+        "Filtro por palavras-chave mostrando publicações correspondentes do Diário Oficial."
+      ]
+    ],
+    "ironbot": [
+      [
+        "IronBot / Radar Laboral",
+        "Búsqueda laboral",
+        "MVP local",
+        "Producto y desarrollo full stack",
+        "Una herramienta local que cruza vacantes con habilidades, modalidad y expectativas salariales.",
+        "Comparar vacantes de distintas fuentes obliga a repetir búsquedas y evaluar cada oferta a mano.",
+        "Construí el flujo local para importar un CV o cargar un perfil, ordenar coincidencias y navegar resultados paginados. Una extensión ayuda a completar formularios.",
+        "La interfaz distingue las vacantes recuperadas de las coincidencias y señala cuándo una fuente tiene cobertura parcial. Los salarios ausentes se marcan como desconocidos.",
+        "MVP local. La extensión ayuda a completar formularios y cada persona revisa sus postulaciones.",
+        "Captura del MVP local con un perfil de ejemplo.",
+        "Interfaz de Radar Laboral con un perfil IT de prueba y sus habilidades."
+      ],
+      [
+        "IronBot / Radar Laboral",
+        "Busca de vagas",
+        "MVP local",
+        "Produto e desenvolvimento full stack",
+        "Uma ferramenta local que cruza vagas com habilidades, modalidade de trabalho e pretensão salarial.",
+        "Comparar vagas de fontes diferentes exige repetir buscas e avaliar manualmente cada oportunidade.",
+        "Criei o fluxo local para importar um currículo ou preencher um perfil, classificar as vagas compatíveis e navegar pelos resultados paginados. Uma extensão auxilia no preenchimento de formulários.",
+        "A interface diferencia as vagas encontradas das compatíveis e sinaliza quando a cobertura de uma fonte é parcial. Salários ausentes são tratados como desconhecidos.",
+        "MVP local. A extensão auxilia no preenchimento e cada pessoa revisa suas candidaturas.",
+        "Captura do MVP local com um perfil de exemplo.",
+        "Interface do Radar Laboral com um perfil de TI de teste e suas habilidades."
+      ]
+    ],
+    "reboti": [
+      [
+        "Reboti",
+        "Juego de navegador",
+        "Prototipo jugable",
+        "Diseño y desarrollo del juego",
+        "Un juego de cocina donde apuntás, rebotás y pasás por las estaciones de la receta antes de servir.",
+        "Crear un juego de cocina fácil de aprender en pantallas táctiles y que recompense la precisión.",
+        "Construí el prototipo web con recetas de pizza y donas, veinte niveles, pistas y progreso guardado en el dispositivo.",
+        "Un ciclo de física con pasos fijos mantiene las trayectorias deterministas. Se puede apuntar arrastrando o con un control de ángulo.",
+        "Prototipo web jugable con progreso local. El motor pasó diez comprobaciones, incluida una solución válida por nivel.",
+        "Captura de una partida en el prototipo web.",
+        "Primer nivel de pizza con la guía de puntería, las estaciones de ingredientes y el pedido."
+      ],
+      [
+        "Reboti",
+        "Jogo de navegador",
+        "Protótipo jogável",
+        "Design e desenvolvimento do jogo",
+        "Um jogo de culinária em que você mira, rebate e passa pelas etapas da receita antes de servir.",
+        "Criar um jogo de culinária fácil de aprender em telas sensíveis ao toque e que premie a precisão.",
+        "Criei o protótipo web com receitas de pizza e donuts, vinte fases, dicas e progresso salvo no dispositivo.",
+        "A simulação de física com passo fixo mantém as trajetórias determinísticas. É possível mirar arrastando ou usando o controle de ângulo.",
+        "Protótipo web jogável com progresso local. O motor passou por dez verificações, incluindo uma solução válida para cada fase.",
+        "Captura de uma partida no protótipo web.",
+        "Primeira fase de pizza com a guia de mira, as estações de ingredientes e o pedido."
+      ]
+    ],
+    "interbanking": [
+      [
+        "Flujos de inversión",
+        "Fintech empresarial",
+        "Recreación visual",
+        "Desarrollador frontend en el equipo de Stefanini",
+        "Consulta de tenencias y revisión de operaciones en un producto de inversión empresarial.",
+        "Los equipos de inversión necesitan encontrar tenencias y revisar operaciones de distintos bancos y monedas.",
+        "Colaboré en las pantallas de tenencias y autorizaciones, incluidos los filtros, las tablas con selección y la paginación.",
+        "Cada operación conserva un ID estable para que su selección se mantenga al actualizar la tabla.",
+        "La recreación se diseñó de forma independiente y usa datos ficticios. Ilustra los patrones de interacción en los que trabajé.",
+        "Recreación visual · datos ficticios.",
+        "Tablero ficticio de tenencias con saldos y una tabla de tres fondos de ejemplo."
+      ],
+      [
+        "Fluxos de investimento",
+        "Fintech empresarial",
+        "Recriação visual",
+        "Desenvolvedor frontend na equipe da Stefanini",
+        "Consulta de posições e revisão de operações em um produto de investimentos para empresas.",
+        "Equipes de investimento precisam encontrar posições e revisar operações de diferentes bancos e moedas.",
+        "Contribuí para as telas de posições e autorizações, incluindo filtros, tabelas com seleção e paginação.",
+        "Cada operação tem um ID estável para manter a seleção quando a tabela é atualizada.",
+        "A recriação foi desenvolvida de forma independente e usa dados fictícios. Ela ilustra os padrões de interação em que trabalhei.",
+        "Recriação visual · dados fictícios.",
+        "Painel fictício de posições com saldos e uma tabela de três fundos de exemplo."
+      ]
+    ],
+    "trama": [
+      [
+        "Trama",
+        "Investigación educativa",
+        "Prototipo de investigación",
+        "Concepto de producto y prototipo de investigación",
+        "Un prototipo que organiza instituciones de educación superior de Argentina según el apoyo financiero que documentan.",
+        "Los costos varían entre instituciones públicas y privadas, y la información sobre becas está dispersa en distintos sitios.",
+        "Organicé el relevamiento en un inventario consultable, con filtros por tipo de institución y evidencia de apoyo financiero.",
+        "El inventario distingue programas documentados, antecedentes, apoyos externos y casos pendientes de verificación.",
+        "Prototipo estático. El inventario corresponde a la fecha del relevamiento y no recibe solicitudes de becas.",
+        "Captura de la cobertura y las categorías de evidencia del prototipo.",
+        "Prototipo Trama con categorías de becas y un desglose por tipo de institución."
+      ],
+      [
+        "Trama",
+        "Pesquisa educacional",
+        "Protótipo de pesquisa",
+        "Conceito de produto e protótipo de pesquisa",
+        "Um protótipo que organiza instituições argentinas de ensino superior de acordo com o apoio financeiro que documentam.",
+        "Os custos variam entre instituições públicas e privadas, e as informações sobre bolsas estão espalhadas por vários sites.",
+        "Organizei a pesquisa em um inventário navegável, com filtros por tipo de instituição e evidência de apoio financeiro.",
+        "O inventário distingue programas documentados, registros anteriores, apoio externo e casos pendentes de verificação.",
+        "Protótipo estático. O inventário retrata o período da pesquisa e não recebe inscrições para bolsas.",
+        "Captura da cobertura e das categorias de evidência do protótipo.",
+        "Protótipo Trama com categorias de bolsas e detalhamento por tipo de instituição."
+      ]
+    ]
+  }
+}
