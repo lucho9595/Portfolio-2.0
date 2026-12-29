@@ -40,6 +40,7 @@ h2{font-size:clamp(2.8rem,6vw,5rem);margin:.45rem 0 1.65rem}
 .card.lead{grid-column:1/-1;display:grid;grid-template-columns:1.6fr 1fr;align-items:center}
 .shot{display:block;background:#263022;overflow:hidden}
 .shot img{aspect-ratio:16/10;object-fit:cover;object-position:top;transition:transform .24s}
+.shot img[src$="paws-and-clouds.png"]{object-fit:contain;object-position:center;background:var(--panel)}
 .shot:hover img{transform:scale(1.025)}
 .card-copy{padding:clamp(1rem,3vw,2rem)}
 .card h3,.jobs h3{font-size:clamp(1.35rem,3vw,2rem);letter-spacing:-.045em;line-height:1.15;margin:.35rem 0 .6rem}
@@ -53,7 +54,7 @@ h2{font-size:clamp(2.8rem,6vw,5rem);margin:.45rem 0 1.65rem}
 .footer{color:var(--muted);border-bottom:0;border-top:1px solid var(--line);font-size:.85rem}
 .case{padding:3rem 0 4rem}
 .back{display:inline-block;margin-bottom:2rem;color:var(--accent)}
-.case h1{font-size:clamp(3.2rem,9vw,7rem);margin:.6rem 0 1.1rem}
+.case h1{font-size:clamp(2.6rem,9vw,7rem);margin:.6rem 0 1.1rem;overflow-wrap:anywhere;text-wrap:balance}
 .case-figure{margin:2rem 0;border:1px solid var(--line);border-radius:.55rem;overflow:hidden}
 figcaption{padding:.6rem .85rem;color:var(--muted);font-size:.85rem}
 .case-copy div{display:grid;grid-template-columns:1fr 2.3fr;gap:1rem;padding:1rem 0;border-top:1px solid var(--line)}
