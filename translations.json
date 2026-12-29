@@ -1,6 +1,11 @@
 {
   "ui": [
     [
+      "Watch demo in Spanish (39 s)",
+      "Ver demo en español (39 s)",
+      "Ver demonstração em espanhol (39 s)"
+    ],
+    [
       "Skip to content",
       "Saltar al contenido",
       "Pular para o conteúdo"
@@ -190,34 +195,6 @@
         "Filtro por palavras-chave mostrando publicações correspondentes do Diário Oficial."
       ]
     ],
-    "ironbot": [
-      [
-        "IronBot / Radar Laboral",
-        "Búsqueda laboral",
-        "MVP local",
-        "Producto y desarrollo full stack",
-        "Una herramienta local que cruza vacantes con habilidades, modalidad y expectativas salariales.",
-        "Comparar vacantes de distintas fuentes obliga a repetir búsquedas y evaluar cada oferta a mano.",
-        "Construí el flujo local para importar un CV o cargar un perfil, ordenar coincidencias y navegar resultados paginados. Una extensión ayuda a completar formularios.",
-        "La interfaz distingue las vacantes recuperadas de las coincidencias y señala cuándo una fuente tiene cobertura parcial. Los salarios ausentes se marcan como desconocidos.",
-        "MVP local. La extensión ayuda a completar formularios y cada persona revisa sus postulaciones.",
-        "Captura del MVP local con un perfil de ejemplo.",
-        "Interfaz de Radar Laboral con un perfil IT de prueba y sus habilidades."
-      ],
-      [
-        "IronBot / Radar Laboral",
-        "Busca de vagas",
-        "MVP local",
-        "Produto e desenvolvimento full stack",
-        "Uma ferramenta local que cruza vagas com habilidades, modalidade de trabalho e pretensão salarial.",
-        "Comparar vagas de fontes diferentes exige repetir buscas e avaliar manualmente cada oportunidade.",
-        "Criei o fluxo local para importar um currículo ou preencher um perfil, classificar as vagas compatíveis e navegar pelos resultados paginados. Uma extensão auxilia no preenchimento de formulários.",
-        "A interface diferencia as vagas encontradas das compatíveis e sinaliza quando a cobertura de uma fonte é parcial. Salários ausentes são tratados como desconhecidos.",
-        "MVP local. A extensão auxilia no preenchimento e cada pessoa revisa suas candidaturas.",
-        "Captura do MVP local com um perfil de exemplo.",
-        "Interface do Radar Laboral com um perfil de TI de teste e suas habilidades."
-      ]
-    ],
     "reboti": [
       [
         "Reboti",
@@ -300,6 +277,62 @@
         "Protótipo estático. O inventário retrata o período da pesquisa e não recebe inscrições para bolsas.",
         "Captura da cobertura e das categorias de evidência do protótipo.",
         "Protótipo Trama com categorias de bolsas e detalhamento por tipo de instituição."
+      ]
+    ],
+    "radarnexo": [
+      [
+        "RadarNexo",
+        "Búsqueda laboral",
+        "Beta cerrada en preparación",
+        "Diseño de producto y desarrollo full stack",
+        "Buscá trabajo con o sin CV, descubrí por qué una vacante encaja con tu perfil y seguí tus postulaciones en un solo lugar.",
+        "Al buscar trabajo en varios portales, volvía a encontrar los mismos avisos y perdía la cuenta de a quién ya había contactado.",
+        "Desarrollé un buscador con filtros por ubicación, modalidad, fecha y sueldo. Podés guardar búsquedas, identificar avisos nuevos y agregar notas y recordatorios a cada postulación.",
+        "El puesto que escribís tiene prioridad. Las habilidades del CV ayudan a ordenar los resultados y explicar cada coincidencia. Así podés explorar otro rubro sin tener que reescribir tu CV.",
+        "La versión 0.4.4 funciona en tu computadora. Una extensión opcional para Chrome y Edge te ayuda a completar formularios y revisar borradores antes de enviarlos. Estoy preparando una beta cerrada.",
+        "RadarNexo · Vista previa de la versión local",
+        "Buscador de RadarNexo con opciones para ingresar un puesto o usar el CV."
+      ],
+      [
+        "RadarNexo",
+        "Busca de emprego",
+        "Beta fechado em preparação",
+        "Design de produto e desenvolvimento full stack",
+        "Busque vagas com ou sem currículo, entenda por que cada vaga combina com o seu perfil e acompanhe suas candidaturas em um só lugar.",
+        "Ao procurar emprego em vários portais, eu encontrava anúncios repetidos e perdia a conta de quem já tinha contatado.",
+        "Criei um buscador com filtros por localização, modalidade, data e salário. Você pode salvar buscas, identificar novas vagas e adicionar notas e lembretes a cada candidatura.",
+        "O cargo digitado tem prioridade. As habilidades do currículo ajudam a ordenar os resultados e explicar cada sugestão. Assim, você pode explorar outra área sem reescrever o currículo.",
+        "A versão 0.4.4 roda localmente. Uma extensão opcional para Chrome e Edge ajuda a preencher formulários e revisar rascunhos antes do envio. Estou preparando um beta fechado.",
+        "RadarNexo · Prévia da versão local",
+        "Busca do RadarNexo com opções para digitar um cargo ou usar o currículo."
+      ]
+    ],
+    "paws-and-clouds": [
+      [
+        "Paws & Clouds",
+        "Plataformas 3D",
+        "Versión jugable",
+        "Diseño y desarrollo de videojuegos",
+        "Saltá entre islas flotantes con Mochi, juntá estrellas para desbloquear amigos y enfrentate a los guardianes de seis mundos.",
+        "En la pantalla de un celular, el jugador necesita saltar, apuntar y esquivar obstáculos sin perder de vista la próxima plataforma.",
+        "Diseñé 30 niveles, seis combates contra jefes y 14 personajes jugables. Con las monedas que juntás podés elegir atuendos, decorar tu isla y mejorar tus lanzamientos.",
+        "Cuando arrastrás el dedo, ves la trayectoria del disparo. Al soltarlo, disparás. Las patitas acompañan el retroceso del lanzador y el personaje se lo guarda en la espalda cuando dejás de disparar.",
+        "Mundo Vivo (v0.8.0) se puede jugar en Android y en PC. La campaña tiene 90 estrellas para encontrar y tres opciones de calidad gráfica para distintos dispositivos.",
+        "Mundo Vivo · Selección de personajes, equipamiento y dos niveles de la campaña.",
+        "Mochi con el lanzador triple, Nina la zorrita y plataformas flotantes en una bahía soleada y bajo la luna."
+      ],
+      [
+        "Paws & Clouds",
+        "Plataforma 3D",
+        "Versão jogável",
+        "Design e desenvolvimento de jogos",
+        "Pule entre ilhas flutuantes com Mochi, colete estrelas para desbloquear amigos e enfrente os guardiões de seis mundos.",
+        "Na tela de um celular, o jogador precisa pular, mirar e desviar de obstáculos sem perder de vista a próxima plataforma.",
+        "Criei 30 fases, seis batalhas contra chefes e 14 personagens jogáveis. Com as moedas coletadas, você pode escolher roupas, decorar sua ilha e melhorar seus lançamentos.",
+        "Arraste o dedo para ver a trajetória e solte para disparar. As patinhas acompanham o recuo do lançador e o personagem o guarda nas costas quando você para de atirar.",
+        "Mundo Vivo (v0.8.0) já pode ser jogado no Android e no PC. A campanha tem 90 estrelas para coletar e três opções de qualidade gráfica para diferentes dispositivos.",
+        "Mundo Vivo · Seleção de personagens, equipamentos e duas fases da campanha.",
+        "Mochi com o lançador triplo, Nina, a raposa, e plataformas flutuantes em uma baía ensolarada e sob o luar."
       ]
     ]
   }

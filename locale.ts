@@ -16,7 +16,7 @@ const prefix = (locale: Locale) => locale === 'en' ? '' : locale + '/';
 function translations(locale: Exclude<Locale, 'en'>, projects: Project[], data: TranslationFile) {
   const index = locale === 'es' ? 0 : 1;
   const entries = data.ui.map(([english, spanish, portuguese]) => [
-    english === 'Web scraping &amp; data pipelines' ? english : escapeHtml(english),
+    english === 'Web scraping &amp; data pipelines' || english === "Let's work together." ? english : escapeHtml(english),
     escapeHtml(index === 0 ? spanish : portuguese),
   ]);
   for (const project of projects) {

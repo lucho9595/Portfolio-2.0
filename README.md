@@ -1,6 +1,6 @@
 # Luciano Coronel · Portfolio
 
-Portfolio and case studies in English. Static TypeScript build with no runtime dependencies.
+Portfolio and case studies in English, Spanish and Brazilian Portuguese. Static TypeScript build with no runtime dependencies.
 
 ## Build and preview
 
@@ -10,13 +10,15 @@ You can also open `dist/index.html` directly in Chrome for a quick visual check.
 
 ## Edit a project
 
-Edit `projects.json`. For a new case, add a unique URL-safe slug, role, status,
+Edit `projects.json` and the matching entries in `translations.json` (Spanish first, then Portuguese).
+Use the field order in `locale.ts`. For a new case, add a unique URL-safe slug, role, status,
 stack, summary, problem, contribution, technical decision and current scope.
 Save the reviewed screenshot under `assets/` and include its filename in
 `image`, its accessible description in `alt`, and its origin in `caption`.
 Add verified public URLs to `links` as label–URL pairs. Entries without an
 available image stay out of the build. The first published entry gets the
-full-width featured layout.
+full-width featured layout. The last card also spans both columns when there is an even number of projects.
+The original IronBot URLs redirect to RadarNexo in each language.
 
 Use public data or clearly labeled fictitious data. Label visual recreations
 in the caption and the image itself. Keep internal screenshots and data out of

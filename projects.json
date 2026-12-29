@@ -20,24 +20,47 @@
     "alt": "Radar Normativo’s keyword filter showing matching notices from the Official Gazette."
   },
   {
-    "slug": "ironbot",
-    "name": "IronBot / Radar Laboral",
-    "kind": "Job discovery",
-    "status": "Local MVP",
-    "role": "Product and full-stack development",
+    "slug": "radarnexo",
+    "links": {
+      "Watch demo in Spanish (39 s)": "../../assets/radarnexo.mp4"
+    },
+    "name": "RadarNexo",
+    "kind": "Job search",
+    "status": "Preparing for closed beta",
+    "role": "Product design and full-stack development",
     "stack": [
       "Python",
       "JavaScript",
-      "Chrome extension"
+      "Chrome / Edge"
     ],
-    "intro": "A local job-search tool that matches listings against skills, work mode and salary preferences.",
-    "problem": "Comparing listings across sources means repeating the same search and manually checking fit.",
-    "work": "Built a local workflow for importing a CV or entering a profile, ranking matches and browsing paginated results. A companion browser extension assists with application forms.",
-    "decision": "The interface separates retrieved listings from ranked matches and surfaces incomplete source coverage. Missing salary is treated as unknown.",
-    "scope": "Local MVP. The extension aids form completion and users review their applications.",
-    "caption": "Screenshot of the local MVP with a sample profile.",
-    "image": "ironbot.png",
-    "alt": "Radar Laboral interface with the sample IT profile and its extracted test skills."
+    "intro": "Search for jobs with or without a résumé, see why a listing matches and keep track of your applications in one place.",
+    "problem": "When I searched across job boards, I kept seeing the same listings and losing track of who I had already contacted.",
+    "work": "I built a search engine with filters for location, work arrangement, date and salary. You can save a search, see new listings and add notes and reminders to each application.",
+    "decision": "The job title you enter takes priority. Skills from your résumé help rank the results and explain each match, so you can explore a different field without rewriting your résumé.",
+    "scope": "Version 0.4.4 runs locally. An optional Chrome and Edge extension helps fill out forms and lets you review drafts before submitting. A closed beta is in preparation.",
+    "image": "radarnexo.png",
+    "caption": "RadarNexo · Local preview",
+    "alt": "RadarNexo job search with options to enter a role or use a résumé."
+  },
+  {
+    "slug": "paws-and-clouds",
+    "name": "Paws & Clouds",
+    "kind": "3D platformer",
+    "status": "Playable build",
+    "role": "Game design and development",
+    "stack": [
+      "Godot 4.5",
+      "GDScript",
+      "Android"
+    ],
+    "intro": "Jump between floating islands with Mochi, collect stars to unlock new friends and face the guardians of six worlds.",
+    "problem": "Players need to jump, aim and dodge on a small screen while keeping the next platform in sight.",
+    "work": "I built 30 levels, six boss encounters and a cast of 14 playable characters. Players spend the coins they collect on outfits, island decorations and upgrades.",
+    "decision": "Drag to preview the trajectory and release to fire. Each character’s paws follow the launcher through recoil, and the launcher moves to their back when they stop firing.",
+    "scope": "Mundo Vivo (v0.8.0) is playable on Android and desktop. The campaign has 90 stars to collect and three graphics presets for different devices.",
+    "image": "paws-and-clouds.png",
+    "caption": "Mundo Vivo · Character selection, equipment and two campaign levels.",
+    "alt": "Mochi with the triple launcher, Nina the fox and floating platforms in a sunny bay and a moonlit sky."
   },
   {
     "slug": "reboti",

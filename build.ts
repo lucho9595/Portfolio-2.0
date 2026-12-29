@@ -38,7 +38,7 @@ function layout(title: string, description: string, content: string, route = '',
 
 function picture(project: Project, root: string, lazy = true) {
   if (!project.image || !project.alt) throw Error(`Missing reviewed image for ${project.slug}`);
-  return `<img src="${root}assets/${escape(project.image)}" alt="${escape(project.alt)}" ${lazy ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async">`;
+  return `<img src="${root}assets/${escape(project.image)}" alt="${escape(project.alt)}" ${lazy ? 'loading="lazy"' : 'fetchpriority="high"'}>`;
 }
 
 function stack(project: Project) {
@@ -47,7 +47,8 @@ function stack(project: Project) {
 
 const published = projects.filter(project => project.image && existsSync('assets/' + project.image));
 function card(project: Project, index: number) {
-  return `<article class="card ${index === 0 ? 'lead' : ''}">
+  const wide = index === 0 || (published.length % 2 === 0 && index === published.length - 1);
+  return `<article class="card ${wide ? 'lead' : ''}">
   <a class="shot" href="projects/${project.slug}/index.html" aria-label="Read ${escape(project.name)} case study">${picture(project, './', index !== 0)}</a>
   <div class="card-copy"><p class="eyebrow">${escape(project.kind)} <span>·</span> ${escape(project.status)}</p>
   <h3><a href="projects/${project.slug}/index.html">${escape(project.name)} <span aria-hidden="true">↗</span></a></h3>
@@ -85,5 +86,15 @@ for (const project of published) {
   writeFileSync(`dist/${route}index.html`, layout(`${project.name} | Luciano Coronel`, project.intro, content, route, '../../'));
 }
 publishLanguages(published, site);
+// Keep previously shared case study links working in each language.
+for (const [prefix, language] of [['', 'en'], ['es/', 'es'], ['pt/', 'pt-BR']]) {
+  const legacy = 'dist/' + prefix + 'projects/ironbot/';
+  const target = '../radarnexo/index.html';
+  mkdirSync(legacy, { recursive: true });
+  writeFileSync(legacy + 'index.html', `<!doctype html><html lang="${language}"><head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${target}">
+    <title>RadarNexo | Luciano Coronel</title></head><body><a href="${target}">RadarNexo</a></body></html>`);
+}
 console.log(`Built homepage and ${published.length} case studies in EN, ES and PT.`);
 
