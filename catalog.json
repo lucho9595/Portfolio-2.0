@@ -1,0 +1,80 @@
+[
+  {
+    "title": "Data and computer vision",
+    "items": [
+      {
+        "slug": "vision",
+        "name": "Gesture recognition",
+        "tech": "MediaPipe · OpenCV · Python · JavaScript",
+        "repo": "deteccion-movimientos",
+        "summary": "Control a cursor with hand gestures. A browser mode tracks hands, faces and objects, while a Python client moves the system pointer."
+      },
+      {
+        "slug": "scraper",
+        "name": "Public document scraper",
+        "tech": "TypeScript · Node.js · Cheerio",
+        "repo": "scraper-challenge",
+        "summary": "Collects metadata and PDFs from Peru’s OEFA portal. It preserves the session between JSF form submissions and paginates without opening a browser."
+      }
+    ]
+  },
+  {
+    "title": "Commerce and web applications",
+    "items": [
+      {
+        "slug": "calendula",
+        "name": "Caléndula Candles",
+        "tech": "Java · Spring Boot · MySQL · JavaScript",
+        "repo": "proyecto-final",
+        "summary": "Connects the cart to inventory so each order checks available stock and appears in the customer’s purchase history."
+      },
+      {
+        "slug": "inventory",
+        "name": "Inventory manager",
+        "tech": "Python · SQLite · unittest",
+        "repo": "sistema-inventario-python",
+        "summary": "Search products by ID, name or category and generate a restocking report using a threshold you choose."
+      },
+      {
+        "slug": "tickets",
+        "name": "Henry Ticket",
+        "tech": "React · Redux · Express · PostgreSQL",
+        "repo": "TICKET-HENRY",
+        "summary": "An event ticket store with customer profiles, favorite events, email notifications and an admin dashboard."
+      },
+      {
+        "slug": "chat",
+        "name": "Chat Web",
+        "tech": "React · Redux · Express · MongoDB",
+        "repo": "ChatApp",
+        "summary": "Real-time messaging with account registration, profile editing and form validation."
+      },
+      {
+        "slug": "catalogs",
+        "name": "Poke App & Videogame App",
+        "tech": "React · Redux · Express · PostgreSQL",
+        "repo": null,
+        "summary": "Two searchable catalogs with combined filters, sorting and forms for creating entries."
+      }
+    ]
+  },
+  {
+    "title": "Game prototypes",
+    "items": [
+      {
+        "slug": "salto-estelar",
+        "name": "Salto Estelar",
+        "tech": "Godot · GDScript · Android",
+        "repo": null,
+        "summary": "A six-level 3D platformer with 18 stars, unlockable characters, checkpoints and automatic saves. Supports touch and keyboard controls."
+      },
+      {
+        "slug": "runavela",
+        "name": "Runavela",
+        "tech": "Python · Tkinter",
+        "repo": null,
+        "summary": "An RPG prototype with three character classes, keyboard movement and a camera that follows the pointer near the edges of the screen."
+      }
+    ]
+  }
+]

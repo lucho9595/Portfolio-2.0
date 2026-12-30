@@ -1,25 +1,5 @@
 [
   {
-    "slug": "radar-normativo",
-    "name": "Radar Normativo",
-    "kind": "Regulatory intelligence",
-    "status": "Prototype + data collector",
-    "role": "Product prototype and data pipeline",
-    "stack": [
-      "Node.js",
-      "Apify",
-      "HTML parsing"
-    ],
-    "intro": "A monitoring prototype for Argentina’s Official Gazette, alongside an Apify actor that extracts First Section notices.",
-    "problem": "Legal and compliance teams need a faster way to find relevant notices in a daily edition of the Official Gazette.",
-    "work": "Built a separate monitoring interface prototype and a collector that saves one dataset record per notice, including identifiers, text and annex metadata.",
-    "decision": "The actor checkpoints notices by ID so an interrupted run can resume without collecting records it already stored.",
-    "scope": "The prototype and actor are separate components. A live integration between the prototype and the actor has not been verified.",
-    "caption": "Screenshot of the local product prototype.",
-    "image": "radar.png",
-    "alt": "Radar Normativo’s keyword filter showing matching notices from the Official Gazette."
-  },
-  {
     "slug": "radarnexo",
     "links": {
       "Watch demo in Spanish (39 s)": "../../assets/radarnexo.mp4"
@@ -51,36 +31,37 @@
     "stack": [
       "Godot 4.5",
       "GDScript",
-      "Android"
+      "Android",
+      "Windows"
     ],
-    "intro": "Jump between floating islands with Mochi, collect stars to unlock new friends and face the guardians of six worlds.",
-    "problem": "Players need to jump, aim and dodge on a small screen while keeping the next platform in sight.",
-    "work": "I built 30 levels, six boss encounters and a cast of 14 playable characters. Players spend the coins they collect on outfits, island decorations and upgrades.",
-    "decision": "Drag to preview the trajectory and release to fire. Each character’s paws follow the launcher through recoil, and the launcher moves to their back when they stop firing.",
-    "scope": "Mundo Vivo (v0.8.0) is playable on Android and desktop. The campaign has 90 stars to collect and three graphics presets for different devices.",
-    "image": "paws-and-clouds.png",
-    "caption": "Mundo Vivo · Character selection, equipment and two campaign levels.",
-    "alt": "Mochi with the triple launcher, Nina the fox and floating platforms in a sunny bay and a moonlit sky."
+    "intro": "A storm scatters 13 friends across 18 worlds. Follow their tracks, find the keys and bring everyone home in this 90-level 3D platformer.",
+    "problem": "How can players find a hidden key or a second route while keeping both thumbs on the touch controls?",
+    "work": "I designed five routes per world, from river crossings to floating islands. Every level has three stars and an optional stamp. Each set of five different stamps lights a lantern back home.",
+    "decision": "The camera follows bends in the path. I added collision shapes to rocks near the river and moved the objective to a brief prompt. Pausing brings the objective and progress back into view.",
+    "scope": "Version 0.19.0, A orillas del arroyo, runs on Android and Windows. The campaign includes 270 stars and 18 lanterns. You can revisit a level to pick up a missed stamp.",
+    "image": "paws-nina-19.webp",
+    "caption": "Nina in A orillas del arroyo, version 0.19.0.",
+    "alt": "Nina, a red fox with a blue scarf, beside a golden star at sunset."
   },
   {
-    "slug": "reboti",
-    "name": "Reboti",
-    "kind": "Browser game",
-    "status": "Playable prototype",
-    "role": "Game design and development",
+    "slug": "radar-normativo",
+    "name": "Radar Normativo",
+    "kind": "Regulatory intelligence",
+    "status": "Prototype + data collector",
+    "role": "Product prototype and data pipeline",
     "stack": [
-      "JavaScript",
-      "Canvas",
-      "Web Audio"
+      "Node.js",
+      "Apify",
+      "HTML parsing"
     ],
-    "intro": "A cooking puzzle game where you aim, bounce and hit recipe stations in order before serving.",
-    "problem": "Make a cooking game that is easy to pick up on a touchscreen and rewards precise aiming.",
-    "work": "Built the browser prototype with pizza and doughnut recipes, twenty levels, hints and locally saved progression.",
-    "decision": "A fixed-step physics loop keeps trajectories deterministic. Players can aim by dragging or use an angle control.",
-    "scope": "Playable web prototype with local progress. The engine’s ten checks passed, including a playable solution for each level.",
-    "caption": "Gameplay screenshot from the local web prototype.",
-    "image": "reboti.png",
-    "alt": "Reboti’s first pizza level showing the aiming guide, ingredient stations and recipe ticket."
+    "intro": "A monitoring prototype for Argentina’s Official Gazette, alongside an Apify actor that extracts First Section notices.",
+    "problem": "Legal and compliance teams need a faster way to find relevant notices in a daily edition of the Official Gazette.",
+    "work": "Built a separate monitoring interface prototype and a collector that saves one dataset record per notice, including identifiers, text and annex metadata.",
+    "decision": "The actor checkpoints notices by ID so an interrupted run can resume without collecting records it already stored.",
+    "scope": "The prototype and actor are separate components. A live integration between the prototype and the actor has not been verified.",
+    "caption": "Screenshot of the local product prototype.",
+    "image": "radar.png",
+    "alt": "Radar Normativo’s keyword filter showing matching notices from the Official Gazette."
   },
   {
     "slug": "interbanking",
@@ -121,5 +102,25 @@
     "caption": "Screenshot of the prototype’s research coverage and evidence categories.",
     "image": "trama.png",
     "alt": "Trama research prototype showing scholarship categories and a breakdown by institution type."
+  },
+  {
+    "slug": "reboti",
+    "name": "Reboti",
+    "kind": "Browser game",
+    "status": "Playable prototype",
+    "role": "Game design and development",
+    "stack": [
+      "JavaScript",
+      "Canvas",
+      "Web Audio"
+    ],
+    "intro": "A cooking puzzle game where you aim, bounce and hit recipe stations in order before serving.",
+    "problem": "Make a cooking game that is easy to pick up on a touchscreen and rewards precise aiming.",
+    "work": "Built the browser prototype with pizza and doughnut recipes, twenty levels, hints and locally saved progression.",
+    "decision": "A fixed-step physics loop keeps trajectories deterministic. Players can aim by dragging or use an angle control.",
+    "scope": "Playable web prototype with local progress. The engine’s ten checks passed, including a playable solution for each level.",
+    "caption": "Gameplay screenshot from the local web prototype.",
+    "image": "reboti.png",
+    "alt": "Reboti’s first pizza level showing the aiming guide, ingredient stations and recipe ticket."
   }
 ]

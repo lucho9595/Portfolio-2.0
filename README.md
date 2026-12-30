@@ -16,8 +16,9 @@ stack, summary, problem, contribution, technical decision and current scope.
 Save the reviewed screenshot under `assets/` and include its filename in
 `image`, its accessible description in `alt`, and its origin in `caption`.
 Add verified public URLs to `links` as label–URL pairs. Entries without an
-available image stay out of the build. The first published entry gets the
-full-width featured layout. The last card also spans both columns when there is an even number of projects.
+available image stay out of the build. Cards follow the order of the JSON array.
+Use `catalog.json` for grouped project summaries and `translations.json` for their localized text.
+Keep the anchors stable because the résumés link to them. Both public PDFs live under `assets/`.
 The original IronBot URLs redirect to RadarNexo in each language.
 
 Use public data or clearly labeled fictitious data. Label visual recreations

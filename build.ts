@@ -45,11 +45,19 @@ function stack(project: Project) {
   return `<ul class="stack" aria-label="Technologies">${project.stack.map(item => `<li>${escape(item)}</li>`).join('')}</ul>`;
 }
 
+type Group = {title:string; items: {slug:string; name:string; tech:string; summary:string; repo:string|null}[]};
+const groups:Group[] = JSON.parse(readFileSync('catalog.json','utf8'));
+const catalog = groups.map(group => `<section class="collection"><h3>${escape(group.title)}</h3><div>${group.items.map(item =>
+  `<article id="${item.slug}"><h4>${escape(item.name)}</h4><p>${escape(item.summary)}</p><div class="details"><span>${escape(item.tech)}</span>${item.repo ? `<a href="${github}/${item.repo}">Source code ↗</a>` : ''}</div></article>`
+).join('')}</div></section>`).join('');
+const gallery = `<div class="gallery">${[
+  ['orilla','Nina at the river crossing in level 2.'],
+  ['faroles','Mochi and Nina at the Lantern Festival.']
+].map(([key,caption])=>`<figure><a href="../../assets/paws-${key}-19.webp"><img src="../../assets/paws-${key}-19.webp" alt="${caption}" loading="lazy"></a><figcaption>${caption}</figcaption></figure>`).join('')}</div>`;
 const published = projects.filter(project => project.image && existsSync('assets/' + project.image));
 function card(project: Project, index: number) {
-  const wide = index === 0 || (published.length % 2 === 0 && index === published.length - 1);
-  return `<article class="card ${wide ? 'lead' : ''}">
-  <a class="shot" href="projects/${project.slug}/index.html" aria-label="Read ${escape(project.name)} case study">${picture(project, './', index !== 0)}</a>
+  return `<article class="card">
+  <a class="shot" href="projects/${project.slug}/index.html" aria-label="Read ${escape(project.name)} case study">${picture(project, './', index > 1)}</a>
   <div class="card-copy"><p class="eyebrow">${escape(project.kind)} <span>·</span> ${escape(project.status)}</p>
   <h3><a href="projects/${project.slug}/index.html">${escape(project.name)} <span aria-hidden="true">↗</span></a></h3>
   <p>${escape(project.intro)}</p><p class="role">${escape(project.role)}</p>${stack(project)}</div></article>`;
@@ -58,15 +66,19 @@ function card(project: Project, index: number) {
 const home = `<section class="hero" aria-labelledby="name">
 <div class="hero-copy"><p class="eyebrow"><span class="dot"></span> Full-Stack Developer · Argentina</p>
 <h1 id="name">Luciano<br><em>Coronel.</em></h1>
-<p class="lede">I build web products and turn messy public data into systems people can use.</p>
-<div class="actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button" href="${email}">Get in touch <span aria-hidden="true">↗</span></a></div></div>
+<p class="lede">I build web applications, automate public document processing and design games.</p>
+<div class="actions"><a class="button primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button" href="${email}">Get in touch <span aria-hidden="true">↗</span></a></div>
+<div class="cv"><span>Download my résumé</span><a download lang="es" href="./assets/CV-Luciano-Coronel-ES.pdf">Español ↓</a><a download lang="en" href="./assets/CV-Luciano-Coronel-EN.pdf">English ↓</a></div></div>
 <aside class="hero-aside" aria-label="Areas of work"><div class="orbit" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
-<ul><li>React / TypeScript / Node.js</li><li>Web scraping &amp; data pipelines</li><li>AI-assisted development</li></ul></aside></section>
+<ul><li>React / TypeScript / Node.js</li><li>Web scraping &amp; data pipelines</li><li>Game development with Godot</li></ul></aside></section>
 <section id="work" class="section"><p class="eyebrow">Portfolio</p><h2>Selected work</h2><div class="cards">${published.map(card).join('')}</div></section>
+<section class="section extra" id="projects"><h2>More projects</h2>${catalog}</section>
 <section id="experience" class="section experience"><div><p class="eyebrow">Since 2018</p><h2>Experience</h2></div>
 <div class="jobs"><article><h3>Stefanini <span>2024–present</span></h3><p>Full-stack development for Interbanking, Toyota and Ford. Built investment workflows and worked on SQL business rules for a billing engine.</p></article>
-<article><h3>Magnar <span>2026</span></h3><p>Built and maintained production scrapers for public legal documents across five Latin American countries. Used Claude Code to support data quality reviews alongside automated checks and code review.</p></article>
-<article><h3>InfoSystema <span>2018–2024</span></h3><p>Developed web applications and maintained MySQL databases.</p></article></div></section>
+<article><h3>Magnar <span>2026</span></h3><p>I built scrapers for legislation and case law in five countries. The Peruvian Ministry of Economy and Finance alone accounted for 28,967 records across 27 document types.</p></article>
+<article><h3>Click Ecommerce <span>2024–present</span></h3><p>I customize Shopify storefronts and build features around each store’s sales process.</p></article>
+<article><h3>InfoSystema <span>2018–2024</span></h3><p>Developed web applications and maintained MySQL databases.</p></article>
+<article><h3>Full-stack teaching assistant <span>2022–2023</span></h3><p>I helped students learn to build full-stack web applications.</p></article></div></section>
 <section id="contact" class="section contact"><p class="eyebrow">Remote · LATAM</p><h2>Let's work together.</h2><p>Open to remote roles in full-stack development and data automation.</p><div class="actions"><a class="button primary" href="${email}">Email me ↗</a><a class="button" href="${linkedin}">LinkedIn ↗</a><a class="button" href="${github}">GitHub ↗</a></div></section>`;
 
 mkdirSync('dist', { recursive: true });
@@ -80,6 +92,7 @@ for (const project of published) {
   <p class="eyebrow">${escape(project.kind)} · ${escape(project.status)}</p><h1>${escape(project.name)}</h1>
   <p class="lede">${escape(project.intro)}</p><p class="role">${escape(project.role)}</p>${stack(project)}
   <figure class="case-figure">${picture(project, '../../', false)}<figcaption>${escape(project.caption)}</figcaption></figure>
+  ${project.slug === 'paws-and-clouds' ? gallery : ''}
   <dl class="case-copy">${[['The problem', project.problem], ['My contribution', project.work], ['Technical decision', project.decision], ['Current state', project.scope]].map(([label, value]) => `<div><dt>${label}</dt><dd>${escape(value)}</dd></div>`).join('')}</dl>
   <div class="actions">${Object.entries(project.links ?? {}).map(([label, url]) => `<a class="button" href="${escape(url)}">${escape(label)} ↗</a>`).join('')}</div></article>`;
   mkdirSync(`dist/${route}`, { recursive: true });

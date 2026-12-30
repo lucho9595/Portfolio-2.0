@@ -164,6 +164,136 @@
       "Chrome extension",
       "Extensión de Chrome",
       "Extensão para Chrome"
+    ],
+    [
+      "I build web applications, automate public document processing and design games.",
+      "Desarrollo aplicaciones web, automatizo el procesamiento de documentos públicos y diseño videojuegos.",
+      "Desenvolvo aplicações web, automatizo o processamento de documentos públicos e crio jogos."
+    ],
+    [
+      "Download my résumé",
+      "Descargá mi CV",
+      "Baixe meu currículo"
+    ],
+    [
+      "Game development with Godot",
+      "Videojuegos con Godot",
+      "Jogos com Godot"
+    ],
+    [
+      "Source code",
+      "Código fuente",
+      "Código-fonte"
+    ],
+    [
+      "More projects",
+      "Más proyectos",
+      "Outros projetos"
+    ],
+    [
+      "Nina at the river crossing in level 2.",
+      "Nina junto al puente del segundo nivel.",
+      "Nina junto à ponte da segunda fase."
+    ],
+    [
+      "Mochi and Nina at the Lantern Festival.",
+      "Mochi y Nina en el Festival de los faroles.",
+      "Mochi e Nina no Festival das Lanternas."
+    ],
+    [
+      "I built scrapers for legislation and case law in five countries. The Peruvian Ministry of Economy and Finance alone accounted for 28,967 records across 27 document types.",
+      "Desarrollé scrapers de normativa y jurisprudencia en cinco países. Solo en el Ministerio de Economía y Finanzas de Perú procesé 28.967 registros de 27 tipos de documento.",
+      "Desenvolvi scrapers de legislação e jurisprudência em cinco países. Só no Ministério da Economia e Finanças do Peru, processei 28.967 registros de 27 tipos de documento."
+    ],
+    [
+      "I customize Shopify storefronts and build features around each store’s sales process.",
+      "Personalizo tiendas Shopify y desarrollo funciones a medida para el proceso de venta de cada negocio.",
+      "Personalizo lojas na Shopify e desenvolvo funcionalidades para o processo de vendas de cada negócio."
+    ],
+    [
+      "Full-stack teaching assistant",
+      "Ayudante de desarrollo full stack",
+      "Monitor de desenvolvimento full stack"
+    ],
+    [
+      "I helped students learn to build full-stack web applications.",
+      "Acompañé a estudiantes de desarrollo web en el aprendizaje de frontend y backend.",
+      "Acompanhei estudantes no aprendizado de desenvolvimento web frontend e backend."
+    ],
+    [
+      "Data and computer vision",
+      "Datos y visión por computadora",
+      "Dados e visão computacional"
+    ],
+    [
+      "Gesture recognition",
+      "Detección de movimientos",
+      "Detecção de movimentos"
+    ],
+    [
+      "Control a cursor with hand gestures. A browser mode tracks hands, faces and objects, while a Python client moves the system pointer.",
+      "Controlá el cursor con gestos de la mano. El navegador detecta manos, caras y objetos, y un cliente en Python mueve el puntero del sistema.",
+      "Controle o cursor com gestos da mão. O navegador detecta mãos, rostos e objetos, e um cliente em Python move o ponteiro do sistema."
+    ],
+    [
+      "Public document scraper",
+      "Scraper de documentos públicos",
+      "Coleta de documentos públicos"
+    ],
+    [
+      "Collects metadata and PDFs from Peru’s OEFA portal. It preserves the session between JSF form submissions and paginates without opening a browser.",
+      "Extrae metadatos y PDF del portal del OEFA de Perú. Mantiene la sesión entre envíos del formulario JSF y recorre las páginas sin abrir un navegador.",
+      "Extrai metadados e PDFs do portal do OEFA do Peru. Mantém a sessão entre envios do formulário JSF e percorre as páginas sem abrir um navegador."
+    ],
+    [
+      "Commerce and web applications",
+      "Comercio y aplicaciones web",
+      "Comércio e aplicações web"
+    ],
+    [
+      "Connects the cart to inventory so each order checks available stock and appears in the customer’s purchase history.",
+      "Conecta el carrito con el inventario. Al crear un pedido, comprueba el stock y guarda la compra en el historial del cliente.",
+      "Conecta o carrinho ao estoque. Ao criar um pedido, verifica a disponibilidade e registra a compra no histórico do cliente."
+    ],
+    [
+      "Inventory manager",
+      "Inventario en Python",
+      "Estoque em Python"
+    ],
+    [
+      "Search products by ID, name or category and generate a restocking report using a threshold you choose.",
+      "Permite buscar por ID, nombre o categoría y generar una lista de reposición con el límite de stock que elijas.",
+      "Permite buscar por ID, nome ou categoria e gerar uma lista de reposição com um limite de estoque definido por você."
+    ],
+    [
+      "An event ticket store with customer profiles, favorite events, email notifications and an admin dashboard.",
+      "Tienda de entradas con perfiles de usuario, eventos favoritos, notificaciones por correo y panel de administración.",
+      "Loja de ingressos com perfis, eventos favoritos, avisos por e-mail e painel administrativo."
+    ],
+    [
+      "Real-time messaging with account registration, profile editing and form validation.",
+      "Mensajería en tiempo real con registro de usuarios, edición del perfil y validación de formularios.",
+      "Mensagens em tempo real com cadastro, edição de perfil e validação de formulários."
+    ],
+    [
+      "Two searchable catalogs with combined filters, sorting and forms for creating entries.",
+      "Dos catálogos con búsquedas, filtros combinados, ordenamiento y formularios para crear entradas.",
+      "Dois catálogos com busca, filtros combinados, ordenação e formulários para criar registros."
+    ],
+    [
+      "Game prototypes",
+      "Prototipos de videojuegos",
+      "Protótipos de jogos"
+    ],
+    [
+      "A six-level 3D platformer with 18 stars, unlockable characters, checkpoints and automatic saves. Supports touch and keyboard controls.",
+      "Plataformas 3D con seis niveles, 18 estrellas, personajes desbloqueables, puntos de reaparición y guardado automático. Se juega con controles táctiles o teclado.",
+      "Jogo de plataforma 3D com seis fases, 18 estrelas, personagens desbloqueáveis, pontos de retorno e salvamento automático. Aceita toque e teclado."
+    ],
+    [
+      "An RPG prototype with three character classes, keyboard movement and a camera that follows the pointer near the edges of the screen.",
+      "Prototipo de rol con tres clases de personaje, movimiento por teclado y una cámara que se desplaza al acercar el puntero a los bordes.",
+      "Protótipo de RPG com três classes, movimento pelo teclado e uma câmera que se desloca ao aproximar o ponteiro das bordas."
     ]
   ],
   "projects": {
@@ -312,27 +442,27 @@
         "Paws & Clouds",
         "Plataformas 3D",
         "Versión jugable",
-        "Diseño y desarrollo de videojuegos",
-        "Saltá entre islas flotantes con Mochi, juntá estrellas para desbloquear amigos y enfrentate a los guardianes de seis mundos.",
-        "En la pantalla de un celular, el jugador necesita saltar, apuntar y esquivar obstáculos sin perder de vista la próxima plataforma.",
-        "Diseñé 30 niveles, seis combates contra jefes y 14 personajes jugables. Con las monedas que juntás podés elegir atuendos, decorar tu isla y mejorar tus lanzamientos.",
-        "Cuando arrastrás el dedo, ves la trayectoria del disparo. Al soltarlo, disparás. Las patitas acompañan el retroceso del lanzador y el personaje se lo guarda en la espalda cuando dejás de disparar.",
-        "Mundo Vivo (v0.8.0) se puede jugar en Android y en PC. La campaña tiene 90 estrellas para encontrar y tres opciones de calidad gráfica para distintos dispositivos.",
-        "Mundo Vivo · Selección de personajes, equipamiento y dos niveles de la campaña.",
-        "Mochi con el lanzador triple, Nina la zorrita y plataformas flotantes en una bahía soleada y bajo la luna."
+        "Diseño y desarrollo del juego",
+        "Una tormenta separa a 13 amigos. Seguí sus huellas, encontrá las llaves y llevalos a casa a lo largo de 90 niveles en 18 mundos.",
+        "¿Cómo hacer para que el jugador descubra una llave escondida o un camino alternativo sin soltar los controles táctiles?",
+        "Diseñé cinco recorridos por mundo, con cruces de ríos, curvas e islas flotantes. Cada nivel tiene tres estrellas y un sello opcional. Cada cinco sellos distintos se enciende un farol en casa.",
+        "La cámara acompaña las curvas del sendero. Ajusté las colisiones de las rocas junto al arroyo y dejé el objetivo en pantalla solo unos segundos. En la pausa se pueden consultar el objetivo y el progreso.",
+        "La versión 0.19.0, A orillas del arroyo, se puede jugar en Android y Windows. Hay 270 estrellas y 18 faroles. Podés volver a cualquier nivel completado para buscar el sello que te faltó.",
+        "Nina en A orillas del arroyo, versión 0.19.0.",
+        "Nina, una zorrita con pañuelo azul, junto a una estrella dorada al atardecer."
       ],
       [
         "Paws & Clouds",
         "Plataforma 3D",
         "Versão jogável",
-        "Design e desenvolvimento de jogos",
-        "Pule entre ilhas flutuantes com Mochi, colete estrelas para desbloquear amigos e enfrente os guardiões de seis mundos.",
-        "Na tela de um celular, o jogador precisa pular, mirar e desviar de obstáculos sem perder de vista a próxima plataforma.",
-        "Criei 30 fases, seis batalhas contra chefes e 14 personagens jogáveis. Com as moedas coletadas, você pode escolher roupas, decorar sua ilha e melhorar seus lançamentos.",
-        "Arraste o dedo para ver a trajetória e solte para disparar. As patinhas acompanham o recuo do lançador e o personagem o guarda nas costas quando você para de atirar.",
-        "Mundo Vivo (v0.8.0) já pode ser jogado no Android e no PC. A campanha tem 90 estrelas para coletar e três opções de qualidade gráfica para diferentes dispositivos.",
-        "Mundo Vivo · Seleção de personagens, equipamentos e duas fases da campanha.",
-        "Mochi com o lançador triplo, Nina, a raposa, e plataformas flutuantes em uma baía ensolarada e sob o luar."
+        "Design e desenvolvimento do jogo",
+        "Uma tempestade separa 13 amigos. Siga as pegadas, encontre as chaves e leve todos de volta para casa em 90 fases distribuídas por 18 mundos.",
+        "Como ajudar o jogador a descobrir uma chave escondida ou um caminho alternativo sem soltar os controles de toque?",
+        "Criei cinco percursos por mundo, com travessias de rios, curvas e ilhas flutuantes. Cada fase tem três estrelas e um selo opcional. A cada cinco selos diferentes, uma lanterna se acende em casa.",
+        "A câmera acompanha as curvas da trilha. Ajustei as colisões das pedras perto do riacho e deixei o objetivo na tela por poucos segundos. A pausa permite consultar o objetivo e o progresso.",
+        "A versão 0.19.0, A orillas del arroyo, roda em Android e Windows. Há 270 estrelas e 18 lanternas. É possível voltar a uma fase concluída para buscar um selo esquecido.",
+        "Nina em A orillas del arroyo, versão 0.19.0.",
+        "Nina, uma raposa de lenço azul, ao lado de uma estrela dourada ao pôr do sol."
       ]
     ]
   }
